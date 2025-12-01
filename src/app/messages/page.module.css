@@ -1,0 +1,148 @@
+.main {
+    padding: 2rem 0;
+    min-height: calc(100vh - 80px);
+    /* Adjust based on navbar height */
+    background: #f8fafc;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 2rem;
+    height: calc(100vh - 140px);
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.sidebar {
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    padding: 1.5rem;
+    margin: 0;
+    font-size: 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.conversationList {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.conversationItem {
+    display: flex;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.conversationItem:hover {
+    background: #f8fafc;
+}
+
+.conversationItem.active {
+    background: #f0f9ff;
+    border-left: 4px solid var(--primary);
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-right: 1rem;
+}
+
+.convInfo {
+    flex: 1;
+    min-width: 0;
+    /* For text truncation */
+}
+
+.convHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.25rem;
+}
+
+.participantName {
+    font-weight: 600;
+    color: var(--foreground);
+}
+
+.timestamp {
+    font-size: 0.75rem;
+    color: var(--text-light);
+}
+
+.lastMessage {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+}
+
+.lastMessage.unread {
+    font-weight: 600;
+    color: var(--foreground);
+}
+
+.badge {
+    background: var(--primary);
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 999px;
+    margin-left: 0.5rem;
+    height: fit-content;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+}
+
+.threadWrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.threadHeader {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.threadHeader h2 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.noSelection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: var(--text-light);
+}
+
+.emptyState {
+    padding: 2rem;
+    text-align: center;
+    color: var(--text-light);
+}

@@ -1,0 +1,93 @@
+.card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: white;
+    position: sticky;
+    top: 100px;
+    overflow: hidden;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+    background: var(--background-secondary);
+}
+
+.tab {
+    flex: 1;
+    padding: 1rem 0.5rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--muted-foreground);
+    transition: all 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.tab:hover {
+    color: var(--foreground);
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.tab.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+    background: white;
+}
+
+.content {
+    padding: 1.5rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.tierName {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--foreground);
+}
+
+.description {
+    color: var(--muted-foreground);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    min-height: 3rem;
+}
+
+.features {
+    margin-bottom: 1.5rem;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--foreground);
+}
+
+.icon {
+    width: 20px;
+    text-align: center;
+}
+
+.actions {
+    padding: 0 1.5rem 1.5rem;
+}
+
+.btn {
+    width: 100%;
+    margin-bottom: 0.75rem;
+}
